@@ -1,97 +1,67 @@
-## About Me
+**Daniel Tan Bi En**
 
-👋 Hey there! I'm a DevOps & SRE engineer from 🇲🇾 Malaysia, currently based in 🇹🇼 Taiwan.
-💻 Passionate about keeping software & systems running smoothly.
-When I'm not debugging or deploying, you'll probably find me playing 🏓, 🏀, 🎸, 🎹 or 📸. ✝️ Follower of the Lord Jesus Christ by the mercy of God.
+**Tel: (+886)97120531 | Email: [b1rd.w8rk@gmail.com](mailto:b1rd.w8rk@gmail.com) | LinkedIn: [www.linkedin.com/in/birdx0810](www.linkedin.com/in/birdx0810)**
 
----
+**Professional Experience**
 
-## Work Experience
+**Finger Game International - Site Reliability Engineer (Apr 2022 - Jul 2024, Aug 2025 - Present)**
 
-### Aug 2025 – Mar 2026 (Current)
+**Key Contributions**
 
-**DevOps/Site Reliability Engineer**
+- Designed and deployed Kubernetes infrastructure using Terraform and Helmfile across EKS and GKE environments.
+- Maintained production clusters hosting game services, internal services and full observability stack.
+- Supported UAT and load testing environments for game services and generated performance reports for engineering teams.
+- Monitor resource usage and implement solutions for reducing costs
+  - Auto-enabling prefix-delegation within EKS cluster, increase maximum pod count of node group from 29 to 110, **reducing node usage by 71%, saving up to approximately 1350USD/m**.
+  - Auto-enabling node max conntrack count, **reducing node requirements by 50%, saving up approximately 540USD/m**.
 
-**Finger Game Int'l. Ltd. Co. Taipei**
+**Full-Time Training in Taipei (FTTT) - IT Support (Aug 2024 - Current)**
 
-- Managed and maintained EKS clusters hosting production game servers.
-- Built UAT environments and conducted QA load testing with comprehensive performance reporting for game servers.
+**Key Contributions**
 
----
-
-### Aug 2024 – June 2025
-
-**Full-Time Training in Taipei (FTTT) Trainee**
-
-- Led the development and maintenance of the FTTT website (WordPress).
-- Led the migration of FTTT servers to new infrastructure.
-- Co-developed a leave application system using LINE API, Apps Script, and Google Sheets as the backend database.
+- Led maintenance and migration of FTTT website (WordPress, Jekyll + GitHub pages).
+  - Refactor WordPress webpage to static page and deploy on GitHub pages, reduce cost of maintaining VPS to 0.
+- Co-developed a leave application system using LINE API, Google Apps Script, and Google Sheets.
+  - Created custom formulas for sanity-check and feedback to users when there is format error, **reduce debugging efforts by more than 80%**.
 - Assisted in maintaining the internal grading system.
+  - Developed ETL workflow for aggregating multiple grading facets into a single report, **reduce human effort by 90%**.
 
----
+**Finger Game International - Data Engineer (Apr 2022 - Jul 2024)**
 
-### Apr 2022 – July 2024
+**Key Contributions**
 
-**DevOps/Site Reliability Engineer**
+- Built ETL pipelines in BigQuery to process large volumes of application logs and user activity data.
+- Developed analytics dashboards in Looker and Metabase used by operations, marketing, accounting, and management teams.
 
-**Finger Game Int'l. Ltd. Co. Taipei**
+**Finger Game International - IT Support Intern (Mar 2019 - Jun 2019)**
 
-- Designed and deployed cloud infrastructure for gaming, data, and internal services using Terraform and Helmfile (Kubernetes) on AWS and GCP.
-- Monitored, deployed, and maintained applications, dependencies, and the full observability stack (metrics, logs, traces) across Kubernetes clusters.
-- Developed internal tools and crawlers for cluster management, including resource usage tracking, log analysis, and billing reports.
+**Key Contributions**
 
----
+- Assisted with network troubleshooting, system administration, and maintain company servers and internal IT infrastructure.
+- Supported ERP system integration and maintenance.
 
-### Apr 2022 – July 2024
+**Education**
 
-**Data Engineer**
+**National Cheng Kung University - Medical Informatics (28 Credits Completed)**
 
-**Finger Game Int'l. Ltd. Co. Taipei**
+- Research Topics:
+  - Membership inference attacks against medical time-series GANs
+- Industry-Academia Collaboration Project:
+  - Developed and deployed an Epidemic Chatbot Service using Flask, LINE API, React, and SpaCy  
+     (MOST 108-2218-E-006-036).
 
-- Designed and built ETL pipelines using BigQuery to process raw user logs, delivering analytics dashboards via Metabase and Looker for operations, marketing, accounting, and management teams.
+**National University of Kaohsiung - Bachelor of Information Management**
 
----
+- Graduate Project: Location-based Augmented Reality social media platform enabling users to post and interact with content tied to physical locations.
 
-### Mar 2019 – June 2019
+**Core Skills**
 
-**Assistant MIS Technician (Intern)**
-
-**Finger Game Int'l. Ltd. Co. Taipei**
-
-- Assisted with network troubleshooting, system administration, ERP system integration, and server hosting and maintenance.
-
----
-
-## Education
-
-### Sept 2019 - Feb 2022
-
-**National Cheng Kung University**
-
-**24 Credits towards MSc. Medical Informatics**
-
-- Conducted research on Time Series GANs and Membership Inference Attacks in Deep Learning.
-- Developed and deployed an Epidemic Chatbot Service using Flask, LINE API, React, and SpaCy (MOST 108-2218-E-006-036).
-
----
-
-### Sept 2015 - June 2019
-
-**National University of Kaohsiung**
-
-**BSc. Information Management**
-
-- Concentrated on networking and security, completing coursework in Computer Networks, CCNA, Network Security, and ISMS.
-
-## Skills
-
-| Category | Technologies |
-| --- | --- |
-| Cloud Platforms | AWS, Google Cloud Platform |
-| Containers & Orchestration | Docker, Kubernetes (EKS, GKE), Helm, Helmfile |
-| Infrastructure as Code | Terraform |
-| Networking & Proxy | Nginx, Traefik, Istio (Service Mesh) |
-| Observability | Prometheus, Grafana, Alertmanager, Thanos/Mimir, Loki, Promtail, Tempo, PromQL, LogQL |
-| Data & Analytics | BigQuery, MongoDB Atlas, Looker (LookML), Metabase |
-| CI/CD | GitLab CI/CD |
-| Programming | Python |
+- Cloud Platforms: AWS, GCP
+- Infrastructure & Platform Engineering: Kubernetes (EKS, GKE), Docker, Helm, Helmfile, Terraform
+- Observability & Monitoring: Prometheus, Grafana, Alertmanager, Loki, Promtail, Tempo, Thanos/Mimir
+- Data Platforms: Looker, BigQuery, MongoDB Atlas, Looker (LookML), Metabase
+- Networking & Proxy: Nginx, Traefik, Istio
+- CI/CD: GitLab CI/CD
+- Programming: Python
+- Data Science Skills: PyTorch, Huggingface Transformers, scikit-learn
+- Languages: Mandarin (fluent), English (fluent), Malay (native)
