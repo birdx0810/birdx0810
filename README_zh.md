@@ -1,4 +1,4 @@
-**譚庭恩 (Daniel Tan Bi En)**
+**陳比恩 (Daniel Tan Bi En)**
 
 **電話: (+886)97120531 | 信箱: [b1rd.w8rk@gmail.com](mailto:b1rd.w8rk@gmail.com) | LinkedIn: [www.linkedin.com/in/birdx0810](www.linkedin.com/in/birdx0810)**
 
